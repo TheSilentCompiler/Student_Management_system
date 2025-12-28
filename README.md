@@ -41,7 +41,7 @@ Clone the Repository:
 
 Bash
 
-git clone https://github.com/YOUR_USERNAME/student-management-system.git
+git clone https://github.com/TheSilentCompiler/Student_Management_system.git
 Compile the Code: Using G++:
 
 Bash
