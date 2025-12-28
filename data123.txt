@@ -1,0 +1,22 @@
+
+
+ID 12
+
+Name Muhammad Bilal
+
+Age 19
+
+Marks 90  89  78  90  89  
+Percentage:  87.2
+Grade:  A
+
+
+ID 13
+
+Name Muhammad Moiz
+
+Age 19
+
+Marks 90  89  90  90  90  
+Percentage:  89.8
+Grade:  A
